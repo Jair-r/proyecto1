@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="350" viewBox="0 0 500 350">
+  <rect width="500" height="350" fill="none"/>
+  <rect x="40" y="40" width="120" height="260" rx="24" fill="#1a1a1c"/>
+  <rect x="190" y="30" width="120" height="270" rx="24" fill="#3a3a3c"/>
+  <rect x="340" y="40" width="120" height="260" rx="24" fill="#cc5500"/>
+  <text x="250" y="330" font-family="Arial, sans-serif" font-size="16" fill="#ffffff" text-anchor="middle">Smartphones destacados</text>
+</svg>

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Iniciar sesión — MarketNica</title>
+  <link rel="stylesheet" href="../css/styles.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <div class="auth-bg">
+    <div class="auth-card">
+      <div class="auth-logo">
+        <span class="icon">🛒</span>
+        MARKET<span style="color:#0080ff">NICA</span>
+      </div>
+
+      <form id="form-login" novalidate>
+        <div class="field">
+          <input type="email" id="correo" placeholder="CORREO" required autocomplete="email" />
+        </div>
+        <div class="field">
+          <input type="password" id="password" placeholder="CONTRASEÑA" required autocomplete="current-password" />
+        </div>
+        <button type="submit" class="btn btn-dark btn-block">SESIÓN INICIAR</button>
+        <div class="form-message" id="login-msg"></div>
+      </form>
+
+      <p class="auth-switch">
+        ¿No tenés cuenta? <a href="registro.html">Registrate acá</a>
+      </p>
+      <p class="auth-switch">
+        <a href="../index.html">← Volver al inicio</a>
+      </p>
+    </div>
+  </div>
+
+  <script type="module" src="../js/firebase-config.js"></script>
+  <script type="module" src="../js/auth.js"></script>
+</body>
+</html>
